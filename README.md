@@ -120,7 +120,7 @@ Only scan hosts you own or have explicit permission to scan. Unauthorized port s
 Third project in my Go learning path. This project is specifically about Go's concurrency primitives — goroutines, channels, and sync.WaitGroup — and how they combine to build high-performance network tooling.
 
 Previous projects:
-- [taskmanager](https://github.com/yourusername/taskmanager) — CLI task manager with Cobra
-- [budgettracker](https://github.com/yourusername/budgettracker) — REST API with PostgreSQL
+- [taskmanager](https://github.com/XU4NLOC/taskmanager) — CLI task manager with Cobra
+- [budgettracker](https://github.com/XU4NLOC/go_http-rest-api.git) — REST API with PostgreSQL
 
 Next: URL Shortener — full backend stack with authentication.
